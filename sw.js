@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mscit-planner-v2';
+const CACHE_NAME = 'mscit-planner-v3';
 const CORE_ASSETS = [
   './',
   './index.html',

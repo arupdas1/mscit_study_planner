@@ -2,7 +2,25 @@
   "done": {
     "1-r1": true,
     "1-r2": true,
-    "1-pr": true
+    "1-pr": true,
+    "2-r1": true,
+    "2-r2": true,
+    "2-pr": true,
+    "3-r1": true,
+    "3-r2": true,
+    "3-pr": true,
+    "4-r1": true,
+    "4-r2": true,
+    "4-pr": true,
+    "5-r1": true,
+    "5-r2": true,
+    "5-pr": true,
+    "6-r1": true,
+    "6-r2": true,
+    "6-pr": true,
+    "7-r1": true,
+    "7-r2": true,
+    "7-pr": true
   },
-  "updatedAt": "2026-12-03T16:18:00Z"
+  "updatedAt": "2026-12-27T16:35:00Z"
 }
